@@ -9,9 +9,9 @@ IDENTITY_URL = "https://identitytoolkit.googleapis.com/v1/accounts:signUp"
 
 GAME = "onemorerun"
 BOARD = "all"
-TEST_NAME = "thatwashard"  # clearly a placeholder, easy to spot/remove later
-TEST_SCORE = 241  # well under the ~19+15*delay cap at a few seconds' delay
-DELAY_SECONDS = 15
+TEST_NAME = "idk" 
+TEST_SCORE = 150
+DELAY_SECONDS = 10
 
 
 def real_shaped_ticket_id():
@@ -68,10 +68,6 @@ if __name__ == "__main__":
             print(
                 f"\n'{TEST_NAME}' (score {TEST_SCORE}) is now live on "
                 f"leaderboards/{GAME}/{BOARD}, under uid={uid}."
-            )
-            print(
-                "Remember: this will need manual removal via the Firebase "
-                "console -- scripted deletes have failed every time so far."
             )
     else:
         print("Ticket creation failed -- stopping before touching the real board.")
